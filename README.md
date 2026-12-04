@@ -140,8 +140,10 @@ C:\> ping 192.168.3.2
 ### Repeat similar tests between other PCs (e.g., PC2 to PC5).
 
 ## 📤 OUTPUT
----
-<img width="972" height="487" alt="image" src="https://github.com/user-attachments/assets/dbb66617-e002-49e9-aba7-4051c2831995" />
+--
+ <img width="1166" height="887" alt="676543806-0e97ed4b-36b0-4c99-9738-816044a55202" src="https://github.com/user-attachments/assets/71eb701c-8191-4be9-a096-f4d3530f59f6" />
+
+
 
 ## 📝 RESULT
 Thus, the computers in multiple networks using Distance Vector Routing Protocol are successfully connected and the connectivity between them is verified.
