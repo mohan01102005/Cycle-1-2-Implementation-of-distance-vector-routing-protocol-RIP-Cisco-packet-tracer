@@ -142,7 +142,8 @@ C:\> ping 192.168.3.2
 ## 📤 OUTPUT
 --
 
- <img width="1920" height="1080" alt="514725096-ad5e0d17-a8b2-41d5-b780-e414201c079c" src="https://github.com/user-attachments/assets/e5eafdb5-8525-4753-8c63-6a3e175d3a74" />
+<img width="1920" height="1080" alt="image" src="https://github.com/user-attachments/assets/8a4140e7-b2b6-4258-8f9a-dee39464218f" />
+
 
  <img width="1166" height="887" alt="676543806-0e97ed4b-36b0-4c99-9738-816044a55202" src="https://github.com/user-attachments/assets/71eb701c-8191-4be9-a096-f4d3530f59f6" />
 
